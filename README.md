@@ -14,6 +14,15 @@
 - 请求抓包与诊断日志，便于排查任务执行情况
 - 脚本凭证提取（供外部签到脚本使用）
 
+## 下载
+
+| 内容 | 地址 |
+| :--- | :--- |
+| 模块 APK（公开版，最新） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
+| 中国移动 11.9.1 客户端 | [下载安装包](https://github.com/fuoins/cmcc-hook/releases/download/v3.98/com.greenpoint.android.mc10086.activity_11.9.1_119101.apk) |
+
+> 当前公开版为 `5.2.24-open`，适配中国移动 App **11.9.1**，已移除抢兑/秒杀功能。
+
 ## 安装与启用
 
 1. 本模块为全新包名，**与早期 `com.cmcchook` 版本不是同一个应用，无法覆盖安装**：请先卸载旧版再安装。
