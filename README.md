@@ -21,7 +21,7 @@
 | 模块 APK（公开版，最新） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
 | 中国移动 11.9.1 客户端 | [下载安装包](https://github.com/fuoins/cmcc-hook/releases/download/v3.98/com.greenpoint.android.mc10086.activity_11.9.1_119101.apk) |
 
-> 当前公开版为 `5.2.24-open`，适配中国移动 App **11.9.1**，已移除抢兑/秒杀功能。
+> 当前公开版为 `5.3.0-open`，适配中国移动 App **11.9.1**，已移除抢兑/秒杀功能。
 
 ## 安装与启用
 
