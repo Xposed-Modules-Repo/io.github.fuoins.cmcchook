@@ -3,6 +3,7 @@
 中国移动 App（包名 `com.greenpoint.android.mc10086.activity`）的 Xposed/LSPosed 模块，用于自动完成签到、福利中心与权益任务，并提供优惠券核销验证码自动读取、多账号隔离和请求抓包诊断等辅助功能。
 
 - **模块包名**：`io.github.fuoins.cmcchook`
+- **适配版本**：中国移动 App 最新版（12.5.9）
 - **源码仓库**：https://github.com/fuoins/cmcc-hook
 - **支持/反馈**：https://github.com/fuoins/cmcc-hook
 
@@ -19,12 +20,14 @@
 | 内容 | 地址 |
 | :--- | :--- |
 | 模块 APK（公开版，最新） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
+| Zygisk 伴随模块（v1.6 zip，要刷入） | [Releases](https://github.com/fuoins/cmcc-hook/releases/latest) |
 
 ## 安装与启用
 
 1. 在 LSPosed 中启用本模块，作用域至少勾选「中国移动」。
-2. 若需短信验证码自动读取，另需勾选「电话服务」`com.android.phone` 及小米的 `com.xiaomi.phone`（系统应用，需先在 LSPosed 打开「显示系统应用」），并重启手机；同时在系统设置里关闭「验证码安全保护」、给中国移动放行「通知类短信」。
-3. 升级后建议强停中国移动或重启一次，并在日志头确认版本号是新的。
+2. 刷入 Zygisk 伴随模块：从 Releases 下载 `cmcc-zygisk-companion-v1.6.zip`，Magisk / KernelSU → 模块 → 从本地安装，刷完重启手机 —— APK 和这个 zip 两个都要装。
+3. 若需短信验证码自动读取，另需勾选「电话服务」`com.android.phone` 及小米的 `com.xiaomi.phone`（系统应用，需先在 LSPosed 打开「显示系统应用」），并重启手机；同时在系统设置里关闭「验证码安全保护」、给中国移动放行「通知类短信」。
+4. 升级后建议强停中国移动或重启一次，并在日志头确认版本号是新的。
 
 ## 免责声明
 
